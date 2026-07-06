@@ -1,3 +1,14 @@
+> [!WARNING]
+> **Superseded by [selva-office](https://github.com/madfam-org/selva-office) (RFC 0024 P4).**
+>
+> This repository is **pending archive**. Its chat, tools, and auth layers are
+> duplicates of selva-office and will not be carried over. Its potentially-unique
+> **artifact-visualization components** (dashboards, documents, charts, flows) are
+> **migrating to selva-office** — see the migration plan in that repo at
+> `docs/penny-migration-plan.md`.
+>
+> **Do not build new work here.** Open new work against selva-office instead.
+
 # PENNY - AI-First Workbench Platform
 
 <div align="center">
