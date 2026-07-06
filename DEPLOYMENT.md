@@ -1,5 +1,10 @@
 # Vercel Deployment Configuration
 
+> [!CAUTION]
+> **DEPRECATED (RFC 0024 P4).** This repository is frozen and superseded by
+> [selva-office](https://github.com/madfam-org/selva-office). Do not deploy
+> penny — these instructions are retained for historical reference only.
+
 ## Critical Setup Instructions
 
 This project requires **Root Directory** configuration in Vercel to deploy correctly.

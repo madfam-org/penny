@@ -1,5 +1,11 @@
 # Contributing to PENNY
 
+> [!CAUTION]
+> **DEPRECATED (RFC 0024 P4).** This repository is frozen and superseded by
+> [selva-office](https://github.com/madfam-org/selva-office). **No PRs,
+> issues, or fixes will be accepted here** — contribute to selva-office
+> instead. The guidelines below are retained for historical reference only.
+
 Thank you for your interest in contributing to PENNY! This document provides guidelines and
 instructions for contributing.
 

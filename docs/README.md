@@ -1,5 +1,11 @@
 # PENNY Platform Documentation
 
+> [!CAUTION]
+> **DEPRECATED (RFC 0024 P4).** This repository is frozen and superseded by
+> [selva-office](https://github.com/madfam-org/selva-office); the artifact
+> layer is being ported per selva-office's `docs/penny-migration-plan.md`.
+> Everything below is retained for historical reference only.
+
 Welcome to the comprehensive documentation for the PENNY platform - an AI-first workbench that combines conversational chat with artifact visualization.
 
 ## 📚 Documentation Structure
