@@ -1,5 +1,13 @@
 # CLAUDE.md
 
+> [!CAUTION]
+> **DEPRECATED (RFC 0024 P4).** This repository is frozen and superseded by
+> [selva-office](https://github.com/madfam-org/selva-office). Agents must NOT
+> build, fix, or extend anything here. The artifact layer is being ported per
+> selva-office `docs/penny-migration-plan.md`; everything else is a duplicate
+> and dies with the archive. Do all new work in selva-office. The only
+> remaining step here is the owner archiving the repo in GitHub settings.
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this
 repository.
 
