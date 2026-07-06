@@ -1,13 +1,24 @@
-> [!WARNING]
-> **Superseded by [selva-office](https://github.com/madfam-org/selva-office) (RFC 0024 P4).**
+> [!CAUTION]
+> **DEPRECATED — superseded by [selva-office](https://github.com/madfam-org/selva-office) (RFC 0024 P4). This repository is frozen.**
 >
-> This repository is **pending archive**. Its chat, tools, and auth layers are
-> duplicates of selva-office and will not be carried over. Its potentially-unique
-> **artifact-visualization components** (dashboards, documents, charts, flows) are
-> **migrating to selva-office** — see the migration plan in that repo at
-> `docs/penny-migration-plan.md`.
+> The consolidation cutover has been executed:
 >
-> **Do not build new work here.** Open new work against selva-office instead.
+> - The artifact type system and the first artifact renderers have been
+>   **ported to selva-office** (Phases A + B of
+>   [`docs/penny-migration-plan.md`](https://github.com/madfam-org/selva-office/blob/main/docs/penny-migration-plan.md);
+>   see [selva-office#204](https://github.com/madfam-org/selva-office/pull/204)).
+>   Remaining renderers follow per that plan's Phases C–F.
+> - Penny's chat, tools, auth, billing, monitoring, and infra layers are
+>   **duplicates of selva-office and will never be carried over** (plan §3).
+> - **CI is a no-op** here: workflows only print an archival notice. The stale
+>   test/build pipelines were removed with the last real commit.
+>
+> **Do not build new work here — no PRs, issues, or fixes will be accepted.**
+> Open all new work against
+> [selva-office](https://github.com/madfam-org/selva-office).
+>
+> _Final step (repo owner action): archive this repository in GitHub
+> Settings → General → Danger Zone → "Archive this repository"._
 
 # PENNY - AI-First Workbench Platform
 
